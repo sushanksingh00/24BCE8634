@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Form</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h2 class="login-title">Login</h2>
+
+    <!-- Status Feedback Banners (Controlled via Pure CSS :target) -->
+    <div id="login-success" class="status-box success">
+      <span>Welcome! Login successful.</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="forgot-sent" class="status-box info">
+      <span>Password reset link sent!</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="facebook-success" class="status-box success">
+      <span>Welcome! Login with Facebook successful.</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="twitter-success" class="status-box success">
+      <span>Welcome! Login with Twitter successful.</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="google-success" class="status-box success">
+      <span>Welcome! Login with Google successful.</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <div id="signup-redirect" class="status-box info">
+      <span>Redirecting to Sign Up page...</span>
+      <a href="#" class="close-btn" title="Dismiss">&times;</a>
+    </div>
+
+    <form action="#login-success">
+      <!-- Username Field -->
+      <div class="input-group">
+        <label for="username">Username</label>
+        <div class="input-wrapper">
+          <i class="fa fa-user-o input-icon" aria-hidden="true"></i>
+          <input type="text" id="username" name="username" placeholder="Type your username" required>
+        </div>
+      </div>
+
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <div class="input-wrapper">
+          <i class="fa fa-lock input-icon" aria-hidden="true"></i>
+          <input type="password" id="password" name="password" placeholder="Type your password" required>
+        </div>
+      </div>
+
+      <div class="forgot-password">
+        <a href="#forgot-sent" class="action-link">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="login-btn">LOGIN</button>
+    </form>
+
+    <!-- Social Media Sign Up Links: Facebook, Twitter, Google -->
+    <div class="social-section">
+      <p class="helper-text">Or Sign Up Using</p>
+      <div class="social-icons">
+        <!-- 1. Facebook -->
+        <a href="#facebook-success" class="social-icon facebook" aria-label="Sign up with Facebook">
+          <i class="fa fa-facebook" aria-hidden="true"></i>
+        </a>
+
+        <!-- 2. Twitter -->
+        <a href="#twitter-success" class="social-icon twitter" aria-label="Sign up with Twitter">
+          <i class="fa fa-twitter" aria-hidden="true"></i>
+        </a>
+
+        <!-- 3. Google -->
+        <a href="#google-success" class="social-icon google" aria-label="Sign up with Google">
+          <i class="fa fa-google" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Sign Up Link -->
+    <div class="signup-section">
+      <p class="helper-text">Or Sign Up Using</p>
+      <a href="#signup-redirect" class="signup-link">SIGN UP</a>
+    </div>
+  </div>
+
+</body>
+</html>

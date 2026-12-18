@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <form class="signup-form" id="signup-form">
+      <div class="form-header">
+        <h1>Create Account</h1>
+      </div>
+
+      <div class="form-body">
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label for="firstname" class="label-title">First name *</label>
+            <div class="input-with-icon">
+              <i class="fa fa-user" aria-hidden="true"></i>
+              <input type="text" id="firstname" class="form-input" placeholder="enter your first name" required />
+            </div>
+          </div>
+          <div class="form-group right">
+            <label for="lastname" class="label-title">Last name</label>
+            <input type="text" id="lastname" class="form-input" placeholder="enter your last name" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="label-title">Email*</label>
+          <div class="input-with-icon">
+            <i class="fa fa-envelope" aria-hidden="true"></i>
+            <input type="email" id="email" class="form-input" placeholder="name@example.com" required />
+          </div>
+        </div>
+
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label for="password" class="label-title">Password *</label>
+            <div class="input-with-icon">
+  <i class="fa fa-lock" aria-hidden="true"></i>
+  <input type="password" id="password" class="form-input" placeholder="enter your password" required />
+</div>
+
+          </div>
+          <div class="form-group right">
+            <label for="confirm-password" class="label-title">Confirm Password *</label>
+            <div class="input-with-icon">
+  <i class="fa fa-lock" aria-hidden="true"></i>
+  <input type="password" id="confirm-password" class="form-input" placeholder="enter your password again" required />
+</div>
+
+          </div>
+        </div>
+
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label class="label-title">Gender:</label>
+            <div class="input-group">
+              <label for="male"><input type="radio" name="gender" value="male" id="male" /> Male</label>
+              <label for="female"><input type="radio" name="gender" value="female" id="female" /> Female</label>
+            </div>
+          </div>
+          <div class="form-group right">
+            <label class="label-title">Hobbies</label>
+            <div class="input-group">
+              <label><input type="checkbox" value="Music" />Music</label>
+              <label><input type="checkbox" value="Sports" />Sports</label>
+              <label><input type="checkbox" value="Travel" />Travel</label>
+              <label><input type="checkbox" value="Movies" />Movies</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label for="income-source" class="label-title">Source of Income</label>
+            <select class="form-input" id="income-source">
+              <option value="Employed">Employed</option>
+              <option value="Self-Employed">Self-Employed</option>
+              <option value="Unemployed">Unemployed</option>
+            </select>
+          </div>
+          <div class="form-group right">
+            <label for="income" class="label-title">Income</label>
+            <div class="range-wrapper">
+              <input type="range" min="20" max="100" step="5" value="20" id="income" oninput="document.getElementById('range-label').innerText = this.value + 'K'" />
+              <span id="range-label">20K</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label for="choose-file" class="label-title">Upload Profile Picture</label>
+            <input type="file" id="choose-file" />
+          </div>
+          <div class="form-group right">
+            <label for="age" class="label-title">Age</label>
+            <input type="number" min="18" max="100" value="18" id="age" class="form-input" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="bio" class="label-title">Bio</label>
+          <textarea id="bio" class="form-input" rows="4"></textarea>
+        </div>
+
+        <p id="error-msg" class="error-text"></p>
+      </div>
+
+      <div class="form-footer">
+        <button type="submit" class="btn">Create</button>
+      </div>
+    </form>
+
+    </div>
+
+</body>
+</html>
